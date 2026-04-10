@@ -1,0 +1,18 @@
+FR: 
+1.	Able to upload new pictures/videos with low latency (memory heavy maybe we can use blob storage)
+2.	Able to like, comment or share reals (write heavy).
+3.	Able to login sign-up.
+4.	Should be able to see the updated feed of connections and suggested (GET QUERY).
+5.	Follow and unfollow users.
+6.	Search with hashtags or usernames etc
+NFR:
+1.	Low latency (~100 ms)
+2.	High availability (99.9% uptime)
+3.	Durability (content should not get lost)
+4.	Reliability 
+5.	Eventual consistency 
+6.	High Throughput
+7.	Scalability (able to handle 500M DAU (1B total users), 50 request per day).
+Estimations:
+1.	Storage: 20% photos and 10% videos per day with (3MB max size of image and 150MB max size of video) – 100M*3MB = 300TB/day images needs and 50*150MB = 7500TB/day vidoes needs. = 7800TB/day = 7800*365 = 2850 PB/year.
+2.	Bandwidth: 7800/24*60*60 ~ 90 GB/sec ~ 720Gbps incoming suppose 100:1 R W ratio then 720*100 = 72Tbps read bandwidth
